@@ -1,0 +1,1 @@
+According to the logs, the server clocked out at 4 p.m. and took the database with it. Fix scheduled: Monday, 9 a.m. sharp.
